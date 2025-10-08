@@ -1,0 +1,33 @@
+{
+  "manifest_version": 3,
+  "name": "LeanConvert Extension",
+  "version": "1.6.0",
+  "description": "Set lc-qa=1 and lc-debug=1, clear site cookies, hard-reload. Made with S2 from João Xavier ;)",
+  "permissions": [
+    "cookies",
+    "tabs",
+    "activeTab"
+  ],
+  "host_permissions": [
+    "<all_urls>"
+  ],
+  "action": {
+    "default_title": "LeanConvert Extension",
+    "default_popup": "popup.html",
+    "default_icon": {
+      "16": "icon.png",
+      "32": "icon.png",
+      "48": "icon.png",
+      "128": "icon.png"
+    }
+  },
+  "icons": {
+    "16": "icon.png",
+    "32": "icon.png",
+    "48": "icon.png",
+    "128": "icon.png"
+  },
+  "background": {
+    "service_worker": "sw.js"
+  }
+}

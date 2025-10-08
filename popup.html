@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>LeanConvert Extension</title>
+  <link rel="stylesheet" href="popup.css" />
+</head>
+<body>
+  <div class="wrap">
+    <header class="topbar">
+      <div class="brand">
+        <img class="brand-logo" src="icon.png" alt="LeanConvert logo" width="34" height="34" />
+        <div class="brand-text">LEANCONVERT</div>
+      </div>
+    </header>
+
+    <main class="content">
+      <section class="card">
+        <h2 class="card-title">Set cookies</h2>
+        <div class="grid buttons">
+          <button id="set-qa" class="btn btn-primary" data-pressable>Set <code>lc-qa=1</code></button>
+          <button id="set-debug" class="btn btn-outline" data-pressable>Set <code>lc-debug=1</code></button>
+        </div>
+      </section>
+
+      <section class="card">
+        <h2 class="card-title">Maintenance</h2>
+        <div class="grid buttons">
+          <button id="clear-cookies" class="btn btn-danger" data-pressable>Clear ALL cookies</button>
+          <button id="hard-reload" class="btn btn-neutral" data-pressable>Hard reload</button>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div id="status" class="status" aria-live="polite"></div>
+    </footer>
+  </div>
+
+  <script src="popup.js"></script>
+</body>
+</html>
